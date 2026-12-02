@@ -1,6 +1,6 @@
 # Pictora içerik
 
-Pictora (Sanat Defteri) iPhone uygulamasının GitHub Pages üzerinden sunulan içeriği.
+Pictora iPhone uygulamasının GitHub Pages üzerinden sunulan içeriği.
 
 - `narration/`: Yolculuk anlatımları (ElevenLabs, Eleven v3). Dosya adı, durağın başlık ve metninin SHA-256 özetinin ilk 16 hanesidir.
 
